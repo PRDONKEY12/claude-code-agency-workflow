@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read", "Write", "Edit", "Glob", "Grep", "WebSearch", "WebFetch",
+      "Bash(python data/db.py:*)", "Bash(sqlite3 data/*)", "Bash(python3 data/*)", "Bash(python scripts/*)"
+    ],
+    "deny": [
+      "Bash(curl:*)", "Bash(wget:*)", "Bash(ssh:*)", "Bash(scp:*)", "Bash(git push:*)",
+      "Bash(sendmail:*)", "Bash(mail:*)", "mcp__*"
+    ]
+  }
+}
